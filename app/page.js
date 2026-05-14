@@ -1,4 +1,4 @@
-import PokemonDetail from "@/components/PokemonDetail";
+import PokemonDetail from "./components/PokemonDetail";
 import { notFound } from "next/navigation";
 
 export async function generateMetadata({ params }) {

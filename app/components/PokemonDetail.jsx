@@ -1,7 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
 import Stats from "./Stats";
-import styles from "./PokemonDetail.module.css";
 
 const COLOURS = {
     normal: "#A8A77A",

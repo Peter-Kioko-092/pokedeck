@@ -1,4 +1,3 @@
-import styles from "./Stat.module.css";
 
 export default function Stat({ parameter, value, units }) {
     return (

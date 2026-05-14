@@ -1,5 +1,4 @@
 import Stat from "./Stat";
-import styles from "./Stats.module.css";
 
 export default function Stats({ stats }) {
     return (
